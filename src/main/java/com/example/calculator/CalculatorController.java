@@ -16,7 +16,7 @@ public class CalculatorController {
 
     @GetMapping ("/maths")
     public int answer (){
-        return calc(20, 30);
+        return calc(40, 30);
     }
 
 }
