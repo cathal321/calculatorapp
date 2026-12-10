@@ -7,16 +7,9 @@ import org.springframework.web.bind.annotation.RestController;
 public class CalculatorController {
 
 
-    public int calc (int a, int b){
-        int c;
-        c = a + b;
-
-        return c;
-    }
-
     @GetMapping ("/maths")
-    public int answer (){
-        return calc(40, 30);
+    public String test(){
+        return"hello";
     }
 
 }
