@@ -1,12 +1,17 @@
 import logo from './logo.svg';
 import './App.css';
 
+
 function App() {
+  function handleClick() {
+    alert('You clicked me!');
+  }
   return (
 <div className = "calculator" >
 
+
   <div className="Buttons">
-    <button>1</button>
+    <button onClick={handleClick}>1</button>
     <button>2</button>
     <button>3</button>
     <button>4</button>
