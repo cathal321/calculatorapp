@@ -8,6 +8,7 @@ function App() {
   }
   return (
 <div className = "calculator" >
+  <div className="display">0</div>
 
 
   <div className="Buttons">
